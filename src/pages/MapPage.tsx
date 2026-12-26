@@ -1,5 +1,5 @@
 import ParkingMap from '../features/map/components/ParkingMap'
-
+import MapLegend from '../features/map/components/MapLegend'
 function MapPage() {
   return (
     <main className="min-h-screen bg-slate-950 p-4 md:p-8">
@@ -26,6 +26,7 @@ function MapPage() {
           </p>
 
           <ParkingMap />
+          <MapLegend />
 
         </section>
 
